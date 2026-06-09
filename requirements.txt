@@ -1,0 +1,10 @@
+pandas
+openpyxl
+numpy
+google-genai
+faiss-cpu
+Flask>=2.2
+openai==2.41.0
+streamlit
+requests
+python-dotenv
